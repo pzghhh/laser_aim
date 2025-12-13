@@ -3,6 +3,7 @@
 
 CMakeFiles/LASER_AIM.dir/main.cpp.o
  /home/a/project/laser_aim/auto_aim/detector.hpp
+ /home/a/project/laser_aim/auto_aim/solve_pnp.hpp
  /home/a/project/laser_aim/io/camera.hpp
  /home/a/project/laser_aim/main.cpp
  /home/a/project/laser_aim/tools/exiter.hpp

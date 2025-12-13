@@ -1,2 +1,2 @@
-/usr/bin/ar qc libauto_aim.a  CMakeFiles/auto_aim.dir/detector.cpp.o
+/usr/bin/ar qc libauto_aim.a  CMakeFiles/auto_aim.dir/detector.cpp.o CMakeFiles/auto_aim.dir/solve_pnp.cpp.o
 /usr/bin/ranlib libauto_aim.a

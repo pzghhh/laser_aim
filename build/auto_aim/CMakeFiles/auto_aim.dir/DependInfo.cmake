@@ -5,6 +5,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
   "/home/a/project/laser_aim/auto_aim/detector.cpp" "/home/a/project/laser_aim/build/auto_aim/CMakeFiles/auto_aim.dir/detector.cpp.o"
+  "/home/a/project/laser_aim/auto_aim/solve_pnp.cpp" "/home/a/project/laser_aim/build/auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 

@@ -143,7 +143,7 @@ CMakeFiles/LASER_AIM.dir/all: auto_aim/CMakeFiles/auto_aim.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/LASER_AIM.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/a/project/laser_aim/build/CMakeFiles 8
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/a/project/laser_aim/build/CMakeFiles 9
 	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/LASER_AIM.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/a/project/laser_aim/build/CMakeFiles 0
 .PHONY : CMakeFiles/LASER_AIM.dir/rule
@@ -165,7 +165,7 @@ CMakeFiles/LASER_AIM.dir/clean:
 io/CMakeFiles/io.dir/all:
 	$(MAKE) -f io/CMakeFiles/io.dir/build.make io/CMakeFiles/io.dir/depend
 	$(MAKE) -f io/CMakeFiles/io.dir/build.make io/CMakeFiles/io.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=5,6,7 "Built target io"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=6,7,8 "Built target io"
 .PHONY : io/CMakeFiles/io.dir/all
 
 # Build rule for subdir invocation for target.
@@ -192,7 +192,7 @@ io/CMakeFiles/io.dir/clean:
 tools/CMakeFiles/tools.dir/all:
 	$(MAKE) -f tools/CMakeFiles/tools.dir/build.make tools/CMakeFiles/tools.dir/depend
 	$(MAKE) -f tools/CMakeFiles/tools.dir/build.make tools/CMakeFiles/tools.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=8 "Built target tools"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=9 "Built target tools"
 .PHONY : tools/CMakeFiles/tools.dir/all
 
 # Build rule for subdir invocation for target.
@@ -219,12 +219,12 @@ tools/CMakeFiles/tools.dir/clean:
 auto_aim/CMakeFiles/auto_aim.dir/all:
 	$(MAKE) -f auto_aim/CMakeFiles/auto_aim.dir/build.make auto_aim/CMakeFiles/auto_aim.dir/depend
 	$(MAKE) -f auto_aim/CMakeFiles/auto_aim.dir/build.make auto_aim/CMakeFiles/auto_aim.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=3,4 "Built target auto_aim"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=3,4,5 "Built target auto_aim"
 .PHONY : auto_aim/CMakeFiles/auto_aim.dir/all
 
 # Build rule for subdir invocation for target.
 auto_aim/CMakeFiles/auto_aim.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/a/project/laser_aim/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/a/project/laser_aim/build/CMakeFiles 3
 	$(MAKE) -f CMakeFiles/Makefile2 auto_aim/CMakeFiles/auto_aim.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/a/project/laser_aim/build/CMakeFiles 0
 .PHONY : auto_aim/CMakeFiles/auto_aim.dir/rule

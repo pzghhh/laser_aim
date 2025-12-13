@@ -1,5 +1,4 @@
-#ifndef DETECTOR_HPP
-#define DETECTOR_HPP
+#pragma once
 
 #include <opencv2/opencv.hpp>
 #include <vector>
@@ -113,5 +112,3 @@ private:
     float distance(const cv::Point2f& p1, const cv::Point2f& p2) const;
     float angleDifference(float a1, float a2) const;
 };
-
-#endif // DETECTOR_HPP

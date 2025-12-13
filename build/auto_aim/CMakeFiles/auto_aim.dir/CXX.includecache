@@ -6,20 +6,26 @@
 
 #IncludeRegexTransform: 
 
-/home/a/project/laser_aim/auto_aim/detector.cpp
-detector.hpp
-/home/a/project/laser_aim/auto_aim/detector.hpp
-algorithm
--
-cmath
--
-numeric
--
-
-/home/a/project/laser_aim/auto_aim/detector.hpp
+../auto_aim/detector.hpp
 opencv2/opencv.hpp
 -
 vector
+-
+
+/home/a/project/laser_aim/auto_aim/solve_pnp.cpp
+auto_aim/detector.hpp
+/home/a/project/laser_aim/auto_aim/auto_aim/detector.hpp
+solve_pnp.hpp
+/home/a/project/laser_aim/auto_aim/solve_pnp.hpp
+opencv2/calib3d.hpp
+-
+cmath
+-
+
+/home/a/project/laser_aim/auto_aim/solve_pnp.hpp
+auto_aim/detector.hpp
+/home/a/project/laser_aim/auto_aim/auto_aim/detector.hpp
+opencv2/opencv.hpp
 -
 
 /usr/local/include/opencv4/opencv2/calib3d.hpp

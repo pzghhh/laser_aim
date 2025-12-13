@@ -70,17 +70,32 @@ auto_aim/CMakeFiles/auto_aim.dir/detector.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/auto_aim.dir/detector.cpp.s"
 	cd /home/a/project/laser_aim/build/auto_aim && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/a/project/laser_aim/auto_aim/detector.cpp -o CMakeFiles/auto_aim.dir/detector.cpp.s
 
+auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.o: auto_aim/CMakeFiles/auto_aim.dir/flags.make
+auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.o: ../auto_aim/solve_pnp.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.o"
+	cd /home/a/project/laser_aim/build/auto_aim && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/auto_aim.dir/solve_pnp.cpp.o -c /home/a/project/laser_aim/auto_aim/solve_pnp.cpp
+
+auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/auto_aim.dir/solve_pnp.cpp.i"
+	cd /home/a/project/laser_aim/build/auto_aim && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/a/project/laser_aim/auto_aim/solve_pnp.cpp > CMakeFiles/auto_aim.dir/solve_pnp.cpp.i
+
+auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/auto_aim.dir/solve_pnp.cpp.s"
+	cd /home/a/project/laser_aim/build/auto_aim && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/a/project/laser_aim/auto_aim/solve_pnp.cpp -o CMakeFiles/auto_aim.dir/solve_pnp.cpp.s
+
 # Object files for target auto_aim
 auto_aim_OBJECTS = \
-"CMakeFiles/auto_aim.dir/detector.cpp.o"
+"CMakeFiles/auto_aim.dir/detector.cpp.o" \
+"CMakeFiles/auto_aim.dir/solve_pnp.cpp.o"
 
 # External object files for target auto_aim
 auto_aim_EXTERNAL_OBJECTS =
 
 auto_aim/libauto_aim.a: auto_aim/CMakeFiles/auto_aim.dir/detector.cpp.o
+auto_aim/libauto_aim.a: auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.o
 auto_aim/libauto_aim.a: auto_aim/CMakeFiles/auto_aim.dir/build.make
 auto_aim/libauto_aim.a: auto_aim/CMakeFiles/auto_aim.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libauto_aim.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/a/project/laser_aim/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX static library libauto_aim.a"
 	cd /home/a/project/laser_aim/build/auto_aim && $(CMAKE_COMMAND) -P CMakeFiles/auto_aim.dir/cmake_clean_target.cmake
 	cd /home/a/project/laser_aim/build/auto_aim && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/auto_aim.dir/link.txt --verbose=$(VERBOSE)
 

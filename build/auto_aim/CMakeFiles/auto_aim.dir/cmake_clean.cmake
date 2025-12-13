@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/auto_aim.dir/detector.cpp.o"
+  "CMakeFiles/auto_aim.dir/solve_pnp.cpp.o"
   "libauto_aim.a"
   "libauto_aim.pdb"
 )

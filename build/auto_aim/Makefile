@@ -152,6 +152,33 @@ detector.cpp.s:
 	cd /home/a/project/laser_aim/build && $(MAKE) -f auto_aim/CMakeFiles/auto_aim.dir/build.make auto_aim/CMakeFiles/auto_aim.dir/detector.cpp.s
 .PHONY : detector.cpp.s
 
+solve_pnp.o: solve_pnp.cpp.o
+
+.PHONY : solve_pnp.o
+
+# target to build an object file
+solve_pnp.cpp.o:
+	cd /home/a/project/laser_aim/build && $(MAKE) -f auto_aim/CMakeFiles/auto_aim.dir/build.make auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.o
+.PHONY : solve_pnp.cpp.o
+
+solve_pnp.i: solve_pnp.cpp.i
+
+.PHONY : solve_pnp.i
+
+# target to preprocess a source file
+solve_pnp.cpp.i:
+	cd /home/a/project/laser_aim/build && $(MAKE) -f auto_aim/CMakeFiles/auto_aim.dir/build.make auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.i
+.PHONY : solve_pnp.cpp.i
+
+solve_pnp.s: solve_pnp.cpp.s
+
+.PHONY : solve_pnp.s
+
+# target to generate assembly for a file
+solve_pnp.cpp.s:
+	cd /home/a/project/laser_aim/build && $(MAKE) -f auto_aim/CMakeFiles/auto_aim.dir/build.make auto_aim/CMakeFiles/auto_aim.dir/solve_pnp.cpp.s
+.PHONY : solve_pnp.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -164,6 +191,9 @@ help:
 	@echo "... detector.o"
 	@echo "... detector.i"
 	@echo "... detector.s"
+	@echo "... solve_pnp.o"
+	@echo "... solve_pnp.i"
+	@echo "... solve_pnp.s"
 .PHONY : help
 
 
